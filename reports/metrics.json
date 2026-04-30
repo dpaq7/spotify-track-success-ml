@@ -1,0 +1,57 @@
+{
+  "data": {
+    "rows": 15000,
+    "target_rate": 0.243
+  },
+  "models": {
+    "Baseline": {
+      "roc_auc": 0.5,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion_matrix": [
+        [
+          2839,
+          0
+        ],
+        [
+          911,
+          0
+        ]
+      ]
+    },
+    "Logistic regression": {
+      "roc_auc": 0.8222,
+      "f1": 0.5765,
+      "precision": 0.434,
+      "recall": 0.8584,
+      "confusion_matrix": [
+        [
+          1819,
+          1020
+        ],
+        [
+          129,
+          782
+        ]
+      ]
+    },
+    "Random forest": {
+      "roc_auc": 0.8754,
+      "f1": 0.6565,
+      "precision": 0.6096,
+      "recall": 0.7113,
+      "confusion_matrix": [
+        [
+          2424,
+          415
+        ],
+        [
+          263,
+          648
+        ]
+      ]
+    }
+  },
+  "best_model": "Random forest"
+}

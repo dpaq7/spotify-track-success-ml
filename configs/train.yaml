@@ -1,0 +1,16 @@
+data:
+  url: "https://huggingface.co/datasets/maharshipandya/spotify-tracks-dataset/resolve/main/dataset.csv"
+  raw_path: "data/raw/spotify_tracks.csv"
+  max_rows: 15000
+  target_threshold: 50
+split:
+  test_size: 0.25
+  random_state: 42
+models:
+  random_state: 42
+  random_forest_estimators: 150
+outputs:
+  metrics_path: "reports/metrics.json"
+  model_dir: "reports/models"
+  figures_dir: "reports/figures"
+  report_path: "reports/model_report.md"
